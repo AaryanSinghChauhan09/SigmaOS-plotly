@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-plotly"
+version = "0.1.0"
+category = "eda"
+description = "Plotly interactive chart management for SigmaOS"
