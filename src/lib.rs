@@ -93,4 +93,43 @@ mod tests {
         // Assert
         assert!(matches!(result, Err(PlotlyError::MaxTracesExceeded(2))));
     }
+
+    #[test]
+    fn test_chart_default_values_aaa() {
+        // Arrange / Act
+        let c = PlotlyChart::new("c1", "Chart");
+        // Assert
+        assert_eq!(c.max_traces, 20);
+        assert_eq!(c.template, "plotly_dark");
+        assert!(c.traces.is_empty());
+    }
+
+    #[test]
+    fn test_with_template_override_aaa() {
+        // Arrange / Act
+        let c = PlotlyChart::new("c2", "T").with_template("plotly");
+        // Assert
+        assert_eq!(c.template, "plotly");
+    }
+
+    #[test]
+    fn test_add_multiple_traces_aaa() {
+        // Arrange
+        let mut c = PlotlyChart::new("c3", "T");
+        // Act
+        c.add_trace(PlotlyTrace::new("a", TraceType::Scatter).unwrap()).unwrap();
+        c.add_trace(PlotlyTrace::new("b", TraceType::Pie).unwrap()).unwrap();
+        // Assert
+        assert_eq!(c.traces.len(), 2);
+    }
+
+    #[test]
+    fn test_trace_mode_none_by_default_aaa() {
+        // Arrange / Act
+        let t = PlotlyTrace::new("t", TraceType::Bar).unwrap();
+        // Assert
+        assert!(t.mode.is_none());
+        assert_eq!(t.trace_type, TraceType::Bar);
+    }
+
 }
