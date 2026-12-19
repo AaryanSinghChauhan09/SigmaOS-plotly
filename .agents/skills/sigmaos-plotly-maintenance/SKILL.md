@@ -1,6 +1,6 @@
 ---
 name: sigmaos-plotly-maintenance
-description: Maintain SigmaOS-plotly (system): Plotly interactive chart management for SigmaOS
+description: "Maintain SigmaOS-plotly (system): Plotly interactive chart management for SigmaOS"
 ---
 
 # SigmaOS-plotly Maintenance & Parity Skill
