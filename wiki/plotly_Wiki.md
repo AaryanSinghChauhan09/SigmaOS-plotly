@@ -6,7 +6,7 @@ Plotly interactive chart management for SigmaOS
 
 SigmaOS-plotly is a SigmaOS component. **Category:** eda
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-plotly`
 
 **Depends on:** (none)
 
