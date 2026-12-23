@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-plotly"
 version = "0.1.0"
-category = "eda"
+category = "Applications"
 description = "Plotly interactive chart management for SigmaOS"
 language = "rust"
 license = "GPL-3.0-or-later"
