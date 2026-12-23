@@ -9,4 +9,4 @@ provides = ["sigmaos-plotly"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
